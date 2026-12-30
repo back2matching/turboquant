@@ -26,7 +26,7 @@ outputs = model(**inputs, past_key_values=cache, use_cache=True)
 ```
 
 ```bash
-pip install turboquant
+pip install "git+https://github.com/back2matching/turboquant"
 ```
 
 ## Why this matters
@@ -38,7 +38,7 @@ TurboQuant compresses the cache to 4 bits (from 16) using Google's TurboQuant al
 ## Install
 
 ```bash
-pip install turboquant
+pip install "git+https://github.com/back2matching/turboquant"
 ```
 
 Or from source:
@@ -215,7 +215,7 @@ The rotation is computed once (not per-token) and the codebook is derived analyt
 
 | Method | Where It Runs | Bits | Setup |
 |--------|---------------|------|-------|
-| **TurboQuant** | Any HuggingFace model | 3-4 | `pip install turboquant` |
+| **TurboQuant** | Any HuggingFace model | 3-4 | `pip install "git+https://github.com/back2matching/turboquant"` |
 | Ollama q8_0 KV | Ollama only | 8 | `OLLAMA_KV_CACHE_TYPE=q8_0` |
 | Ollama q4_0 KV | Ollama only | 4 | `OLLAMA_KV_CACHE_TYPE=q4_0` |
 | vLLM FP8 KV | vLLM only | 8 | `kv_cache_dtype="fp8"` |
